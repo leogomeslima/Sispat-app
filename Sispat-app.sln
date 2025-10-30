@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "Sispat-app", "Sispat-app\Sispat-app.esproj", "{CF102F9B-B4F1-6F53-2B8C-2237F25043B5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CF102F9B-B4F1-6F53-2B8C-2237F25043B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF102F9B-B4F1-6F53-2B8C-2237F25043B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF102F9B-B4F1-6F53-2B8C-2237F25043B5}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{CF102F9B-B4F1-6F53-2B8C-2237F25043B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF102F9B-B4F1-6F53-2B8C-2237F25043B5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF102F9B-B4F1-6F53-2B8C-2237F25043B5}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {336356A7-1AF3-4961-93A2-CE2CB8757C89}
+	EndGlobalSection
+EndGlobal
